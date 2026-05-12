@@ -1,3 +1,8 @@
+---
+name: saas-pricing-analyzer
+description: Analyzes SaaS subscription pricing data to produce tier effectiveness diagnostics, concentration risk assessments, and optimization recommendations with projected revenue impact. Use when the user shares pricing tiers, customer counts, MRR/ARR figures, or billing platform exports (Stripe, Chargebee, Paddle) and asks for a pricing sanity check, pricing strategy review, tier optimization, board/fundraising prep, or a full pricing deep dive.
+---
+
 # SaaS Pricing Analyzer
 
 A skill for turning real subscription revenue data into a pricing diagnostic with tier effectiveness analysis, concentration risk assessment, optimization recommendations, and projected revenue impact.
